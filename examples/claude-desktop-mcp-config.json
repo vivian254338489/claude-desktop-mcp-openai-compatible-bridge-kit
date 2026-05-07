@@ -1,0 +1,12 @@
+{
+  "mcpServers": {
+    "openai-compatible-diagnostics": {
+      "command": "node",
+      "args": ["C:/path/to/openai-compatible-mcp-server/dist/server.js"],
+      "env": {
+        "OPENAI_COMPAT_BASE_URL": "https://www.tken.shop/v1",
+        "OPENAI_COMPAT_API_KEY": "replace-with-provider-key"
+      }
+    }
+  }
+}
